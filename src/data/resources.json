@@ -1,0 +1,277 @@
+{
+  "resources": [
+    {
+      "id": "res-001",
+      "slug": "image-upscaler-skill",
+      "name": "Image Upscaler Pro",
+      "type": "skill",
+      "typeLabel": "AI 技能",
+      "version": "2.1.0",
+      "summary": "AI 图像无损放大技能，支持 4x 分辨率提升与细节恢复。",
+      "description": "基于深度学习的图像超分辨率技能，专为设计师和摄影师打造。支持 JPG/PNG/WebP 格式，4x 放大同时保留纹理细节，适合后期处理和作品展示。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=minimal%20image%20upscaler%20tool%20preview%20interface%20on%20white%20background%2C%20side%20by%20side%20before%20after%20comparison%2C%20clean%20editorial%20style&image_size=landscape_16_9",
+      "tags": ["图像处理", "超分辨率", "REST API"],
+      "featured": true,
+      "releaseDate": "2025-09-15",
+      "lastUpdated": "2025-11-10",
+      "githubUrl": "https://github.com/az-studio/image-upscaler",
+      "features": [
+        { "title": "4x 超分辨率", "description": "基于 ESRGAN 模型，智能恢复图像细节和纹理" },
+        { "title": "批量处理", "description": "支持一次上传 100+ 张图片队列处理" },
+        { "title": "格式保留", "description": "自动识别原格式，输出 WebP/PNG/JPG" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=clean%20image%20comparison%20interface%20before%20and%20after%20upscaling%2C%20white%20minimal%20design&image_size=landscape_16_9",
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=batch%20processing%20dashboard%20white%20background%2C%20progress%20bars%2C%20clean%20editorial%20layout&image_size=landscape_16_9"
+      ],
+      "installGuide": "通过 Skill Marketplace 一键安装，或手动下载配置文件导入。",
+      "usageGuide": "上传图片 → 选择放大倍率 → 自动处理 → 下载结果。支持 API 集成。",
+      "changelog": [
+        { "version": "2.1.0", "date": "2025-11-10", "changes": ["新增批量处理模式", "优化 4K 图像性能"] },
+        { "version": "2.0.0", "date": "2025-10-01", "changes": ["升级至 ESRGAN v2 模型", "全新 UI 界面"] }
+      ]
+    },
+    {
+      "id": "res-002",
+      "slug": "prompt-engineer-toolkit",
+      "name": "Prompt Engineer Toolkit",
+      "type": "tool",
+      "typeLabel": "设计工具",
+      "version": "1.4.2",
+      "summary": "AI 提示词工程工具箱，模板库 + 变量系统 + 版本管理。",
+      "description": "面向设计师和创作者的提示词工程工具，提供结构化模板、变量库、版本历史和 A/B 测试功能。帮助团队快速构建可复用的高质量 Prompt。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=prompt%20engineering%20interface%20on%20white%20background%2C%20text%20editor%20with%20template%20variables%2C%20minimal%20clean%20design&image_size=landscape_16_9",
+      "tags": ["Prompt", "模板", "团队协作"],
+      "featured": true,
+      "releaseDate": "2025-08-20",
+      "lastUpdated": "2025-11-18",
+      "githubUrl": "https://github.com/az-studio/prompt-toolkit",
+      "features": [
+        { "title": "模板库", "description": "内置 50+ 行业模板，覆盖设计、营销、开发场景" },
+        { "title": "变量系统", "description": "可配置变量占位符，一键生成批量变体" },
+        { "title": "版本历史", "description": "Git 式版本追踪，随时回滚" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=prompt%20template%20library%20interface%2C%20card%20grid%20layout%2C%20white%20background%2C%20editorial%20style&image_size=landscape_16_9"
+      ],
+      "installGuide": "Chrome/Edge 浏览器扩展，或独立桌面应用（macOS/Windows）。",
+      "usageGuide": "新建模板 → 插入变量 → 填充值 → 导出或发送至 AI 平台。",
+      "changelog": [
+        { "version": "1.4.2", "date": "2025-11-18", "changes": ["修复变量转义问题", "新增 GPT-4o 模板集"] }
+      ]
+    },
+    {
+      "id": "res-003",
+      "slug": "brand-identity-automation",
+      "name": "Brand Identity Automation",
+      "type": "workflow",
+      "typeLabel": "工作流",
+      "version": "1.0.0",
+      "summary": "自动化品牌视觉生成工作流：Logo → 色彩 → 字体 → 应用物料。",
+      "description": "从品牌关键词出发，一键生成完整品牌视觉系统，包含 Logo 概念、色彩方案、字体配对和 10+ 应用物料预览。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=brand%20identity%20workflow%20diagram%20white%20background%2C%20flowchart%20with%20nodes%2C%20minimal%20infographic%20style&image_size=landscape_16_9",
+      "tags": ["品牌设计", "自动化", "工作流"],
+      "featured": true,
+      "releaseDate": "2025-11-01",
+      "lastUpdated": "2025-11-01",
+      "features": [
+        { "title": "完整品牌系统", "description": "从 Logo 到名片、社交媒体配图一站式生成" },
+        { "title": "风格一致性", "description": "确保所有物料保持统一的视觉语言" },
+        { "title": "可导出", "description": "输出 PNG/SVG/PDF 格式，可直接用于生产" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=brand%20identity%20mockup%20sheet%20white%20background%2C%20logo%2C%20colors%2C%20business%20card%2C%20minimal%20editorial&image_size=landscape_16_9"
+      ],
+      "usageGuide": "输入品牌名 + 关键词 → AI 生成 Logo 概念 → 选定风格 → 批量产出物料。",
+      "changelog": [
+        { "version": "1.0.0", "date": "2025-11-01", "changes": ["首个正式版本发布"] }
+      ]
+    },
+    {
+      "id": "res-004",
+      "slug": "figma-to-code-plugin",
+      "name": "Figma to Clean Code",
+      "type": "plugin",
+      "typeLabel": "AI 插件",
+      "version": "3.2.1",
+      "summary": "Figma 插件：智能转换设计稿为 Next.js/Tailwind 组件代码。",
+      "description": "选中 Figma 图层，自动生成干净的 React + Tailwind 代码。支持组件化拆分、响应式适配、设计 Token 映射。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=figma%20plugin%20interface%20code%20preview%20white%20background%2C%20split%20view%20design%20and%20code%2C%20minimal%20clean&image_size=landscape_16_9",
+      "tags": ["Figma", "代码生成", "前端"],
+      "featured": false,
+      "releaseDate": "2025-06-10",
+      "lastUpdated": "2025-11-15",
+      "githubUrl": "https://github.com/az-studio/figma-to-code",
+      "features": [
+        { "title": "智能组件化", "description": "自动识别重复模式，生成可复用组件" },
+        { "title": "响应式适配", "description": "生成移动/平板/桌面断点代码" },
+        { "title": "Token 映射", "description": "将 Figma 变量映射为设计 Token" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=figma%20selection%20to%20react%20code%20workflow%2C%20before%20after%20interface%2C%20white%20background&image_size=landscape_16_9"
+      ],
+      "installGuide": "Figma Community 搜索「AZ Figma to Code」安装，或导入 manifest 文件。",
+      "usageGuide": "选中 Frame → 点击 Generate → 复制代码到项目 → 调整样式。",
+      "changelog": [
+        { "version": "3.2.1", "date": "2025-11-15", "changes": ["新增 Vue 3 输出支持", "修复 SVG 导出问题"] },
+        { "version": "3.0.0", "date": "2025-09-01", "changes": ["全新 AI 引擎", "支持自定义输出模板"] }
+      ]
+    },
+    {
+      "id": "res-005",
+      "slug": "ai-video-storyboard",
+      "name": "AI Video Storyboard",
+      "type": "project",
+      "typeLabel": "AI 项目",
+      "version": "0.9.0",
+      "summary": "用 AI 从文字脚本自动生成分镜脚本与关键帧画面。",
+      "description": "视频创作者利器。输入脚本文案，AI 自动拆分镜头、生成分镜描述和关键帧视觉预览，导出可拍摄的专业分镜文档。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=video%20storyboard%20grid%20layout%20white%20background%2C%206%20frames%20with%20descriptions%2C%20editorial%20minimal%20style&image_size=landscape_16_9",
+      "tags": ["视频", "分镜", "预发布"],
+      "featured": true,
+      "releaseDate": "2025-10-12",
+      "lastUpdated": "2025-11-20",
+      "features": [
+        { "title": "智能镜头拆分", "description": "AI 理解脚本语义，自动规划镜头序列" },
+        { "title": "关键帧预览", "description": "为每个镜头生成 AI 概念图" },
+        { "title": "导出文档", "description": "PDF 分镜表 + CSV 拍摄清单" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=storyboard%20editor%20interface%2C%20timeline%20and%20frame%20preview%2C%20white%20background%2C%20clean%20layout&image_size=landscape_16_9"
+      ],
+      "changelog": [
+        { "version": "0.9.0", "date": "2025-11-20", "changes": ["Beta 发布", "支持多比例输出"] }
+      ]
+    },
+    {
+      "id": "res-006",
+      "slug": "color-palette-ai",
+      "name": "Color Palette AI",
+      "type": "experiment",
+      "typeLabel": "实验",
+      "version": "0.3.0",
+      "summary": "从参考图像提取和谐配色方案的实验性 AI。",
+      "description": "上传任意图片，AI 识别情绪和风格，生成 3-7 色的和谐配色方案。探索色彩理论与 AI 美学判断的边界。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=color%20palette%20swatches%20on%20white%20background%2C%205%20color%20bars%2C%20minimal%20editorial%20design&image_size=landscape_16_9",
+      "tags": ["色彩", "实验", "美学"],
+      "featured": false,
+      "releaseDate": "2025-07-01",
+      "lastUpdated": "2025-10-28",
+      "features": [
+        { "title": "情绪分析", "description": "识别图像中的情绪调性" },
+        { "title": "色彩理论", "description": "基于互补/三角色/类似色规则生成" },
+        { "title": "Figma 同步", "description": "一键发送至 Figma 变量" }
+      ],
+      "screenshots": [],
+      "changelog": [
+        { "version": "0.3.0", "date": "2025-10-28", "changes": ["新增情绪标签", "优化暗色方案"] }
+      ]
+    },
+    {
+      "id": "res-007",
+      "slug": "audio-transcribe-skill",
+      "name": "Audio to Structured Notes",
+      "type": "skill",
+      "typeLabel": "AI 技能",
+      "version": "1.2.0",
+      "summary": "会议录音转写并自动整理为结构化笔记与行动项。",
+      "description": "专为团队会议设计的音频处理技能。支持中英日韩多语言转写，自动识别发言人，提取决议和待办事项。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=audio%20waveform%20and%20transcript%20interface%20white%20background%2C%20clean%20notes%20layout&image_size=landscape_16_9",
+      "tags": ["音频", "转写", "会议"],
+      "featured": false,
+      "releaseDate": "2025-09-01",
+      "lastUpdated": "2025-11-05",
+      "githubUrl": "https://github.com/az-studio/audio-notes",
+      "features": [
+        { "title": "多语言支持", "description": "中英日韩混合音频自动识别" },
+        { "title": "说话人分离", "description": "自动标注不同发言者" },
+        { "title": "行动项提取", "description": "AI 识别并整理 TODO 和决议" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=meeting%20notes%20structured%20document%20white%20background%2C%20editorial%20clean%20typography&image_size=landscape_16_9"
+      ],
+      "changelog": [
+        { "version": "1.2.0", "date": "2025-11-05", "changes": ["新增说话人分离", "支持 MP4 提取"] }
+      ]
+    },
+    {
+      "id": "res-008",
+      "slug": "3d-mockup-generator",
+      "name": "3D Mockup Generator",
+      "type": "plugin",
+      "typeLabel": "AI 插件",
+      "version": "2.0.0",
+      "summary": "Blender 插件：一键将平面设计转换为专业 3D 样机。",
+      "description": "在 Blender 中选中平面设计图，插件自动建模、打光、渲染为真实感产品样机。支持包装、海报、名片等 20+ 模板。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=3d%20product%20mockup%20render%20white%20background%2C%20clean%20studio%20lighting%2C%20minimal%20editorial&image_size=landscape_16_9",
+      "tags": ["3D", "Blender", "样机"],
+      "featured": false,
+      "releaseDate": "2025-05-18",
+      "lastUpdated": "2025-10-20",
+      "githubUrl": "https://github.com/az-studio/3d-mockup",
+      "features": [
+        { "title": "20+ 模板", "description": "包装、电子产品、印刷品等" },
+        { "title": "PBR 材质", "description": "真实物理材质反射" },
+        { "title": "HDR 环境", "description": "自动匹配最佳环境光照" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=3d%20mockup%20gallery%20grid%20white%20background%2C%20product%20renders%2C%20editorial%20layout&image_size=landscape_16_9"
+      ],
+      "installGuide": "下载 .zip → Blender 偏好设置 → 安装插件 → 启用。",
+      "usageGuide": "导入设计图 → 选择模板 → 调整参数 → 渲染。",
+      "changelog": [
+        { "version": "2.0.0", "date": "2025-10-20", "changes": ["完全重写渲染引擎", "新增 8 个模板"] }
+      ]
+    },
+    {
+      "id": "res-009",
+      "slug": "web-design-critic",
+      "name": "Web Design Critic",
+      "type": "experiment",
+      "typeLabel": "实验",
+      "version": "0.5.0",
+      "summary": "AI 网页设计评论家：分析设计稿并给出专业改进建议。",
+      "description": "上传网页设计截图，AI 从排版、色彩、间距、视觉层级、可访问性五个维度进行专业审查，输出改进清单。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=design%20critique%20dashboard%20white%20background%2C%20score%20cards%20and%20feedback%20list%2C%20minimal%20clean%20layout&image_size=landscape_16_9",
+      "tags": ["审查", "反馈", "可访问性"],
+      "featured": false,
+      "releaseDate": "2025-08-15",
+      "lastUpdated": "2025-11-12",
+      "features": [
+        { "title": "五维评分", "description": "排版/色彩/间距/层级/可访问性" },
+        { "title": "具体建议", "description": "可操作的改进方向" },
+        { "title": "行业对标", "description": "与同类产品的设计基准对比" }
+      ],
+      "screenshots": [],
+      "changelog": [
+        { "version": "0.5.0", "date": "2025-11-12", "changes": ["新增 WCAG 可访问性检测"] }
+      ]
+    },
+    {
+      "id": "res-010",
+      "slug": "social-media-scheduler",
+      "name": "Social Content Scheduler",
+      "type": "workflow",
+      "typeLabel": "工作流",
+      "version": "1.1.0",
+      "summary": "AI 驱动的社交媒体内容批量生成与定时发布工作流。",
+      "description": "输入主题关键词，AI 自动生成多平台适配内容（微博/X/Instagram/小红书），规划发布时间，统一管理排期。",
+      "cover": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=social%20media%20content%20calendar%20white%20background%2C%20weekly%20grid%20layout%2C%20editorial%20minimal&image_size=landscape_16_9",
+      "tags": ["社交媒体", "自动化", "内容"],
+      "featured": false,
+      "releaseDate": "2025-10-05",
+      "lastUpdated": "2025-11-08",
+      "features": [
+        { "title": "多平台适配", "description": "同一主题自动生成不同平台风格内容" },
+        { "title": "智能排期", "description": "基于目标受众活跃时间推荐发布窗口" },
+        { "title": "统一管理", "description": "一个日历视图管理所有平台" }
+      ],
+      "screenshots": [
+        "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=content%20scheduler%20calendar%20view%20white%20background%2C%20weekly%20timeline%2C%20clean%20design&image_size=landscape_16_9"
+      ],
+      "changelog": [
+        { "version": "1.1.0", "date": "2025-11-08", "changes": ["新增小红书平台", "优化排期算法"] }
+      ]
+    }
+  ]
+}
