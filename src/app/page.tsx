@@ -5,6 +5,17 @@ import { RippleDistortion } from "@/components/RippleDistortion";
 import { VariableProximity } from "@/components/VariableProximity";
 import { getFeaturedResources } from "@/lib/resources";
 
+const HERO_PROXIMITY = {
+  fromColor: "rgba(255,255,255,0.60)",
+  toColor: "#ffffff",
+  fromFontVariationSettings: "'wght' 305, 'opsz' 44",
+  toFontVariationSettings: "'wght' 900, 'opsz' 60",
+  radius: 220,
+  scale: 1.10,
+  lift: 0.05,
+  smoothing: 0.18,
+} as const;
+
 export default function HomePage() {
   const featured = getFeaturedResources(6);
 
@@ -39,23 +50,13 @@ export default function HomePage() {
 
         {/* 内容层 */}
         <div className="container-az relative z-10 text-left">
-          <div className="space-y-11">
+          <div className="space-y-16">
             {/* 第一行 */}
             <p
               className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
               style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
             >
-              <VariableProximity
-                label="你来了"
-                fromColor="rgba(255,255,255,0.40)"
-                toColor="rgba(255,255,255,0.85)"
-                fromFontVariationSettings="'wght' 305, 'opsz' 44"
-                toFontVariationSettings="'wght' 600, 'opsz' 60"
-                radius={220}
-                scale={1.06}
-                lift={0.04}
-                smoothing={0.18}
-              />
+              <VariableProximity label="你来了" {...HERO_PROXIMITY} />
             </p>
 
             {/* 第二组 */}
@@ -64,33 +65,13 @@ export default function HomePage() {
                 className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
                 style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
               >
-                <VariableProximity
-                  label="粼光便与你相拥"
-                  fromColor="rgba(255,255,255,0.55)"
-                  toColor="#ffffff"
-                  fromFontVariationSettings="'wght' 630, 'opsz' 44"
-                  toFontVariationSettings="'wght' 900, 'opsz' 60"
-                  radius={220}
-                  scale={1.08}
-                  lift={0.05}
-                  smoothing={0.18}
-                />
+                <VariableProximity label="粼光便与你相拥" {...HERO_PROXIMITY} />
               </p>
               <p
                 className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
                 style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
               >
-                <VariableProximity
-                  label="澄澈而炽烈"
-                  fromColor="rgba(255,255,255,0.40)"
-                  toColor="rgba(255,255,255,0.85)"
-                  fromFontVariationSettings="'wght' 305, 'opsz' 44"
-                  toFontVariationSettings="'wght' 600, 'opsz' 60"
-                  radius={220}
-                  scale={1.06}
-                  lift={0.04}
-                  smoothing={0.18}
-                />
+                <VariableProximity label="澄澈而炽烈" {...HERO_PROXIMITY} />
               </p>
             </div>
 
@@ -100,33 +81,13 @@ export default function HomePage() {
                 className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
                 style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
               >
-                <VariableProximity
-                  label="自由黎明"
-                  fromColor="rgba(255,255,255,0.55)"
-                  toColor="#ffffff"
-                  fromFontVariationSettings="'wght' 630, 'opsz' 44"
-                  toFontVariationSettings="'wght' 900, 'opsz' 60"
-                  radius={220}
-                  scale={1.08}
-                  lift={0.05}
-                  smoothing={0.18}
-                />
+                <VariableProximity label="自由黎明" {...HERO_PROXIMITY} />
               </p>
               <p
                 className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
                 style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
               >
-                <VariableProximity
-                  label="你来了"
-                  fromColor="rgba(255,255,255,0.40)"
-                  toColor="rgba(255,255,255,0.85)"
-                  fromFontVariationSettings="'wght' 305, 'opsz' 44"
-                  toFontVariationSettings="'wght' 600, 'opsz' 60"
-                  radius={220}
-                  scale={1.06}
-                  lift={0.04}
-                  smoothing={0.18}
-                />
+                <VariableProximity label="你来了" {...HERO_PROXIMITY} />
               </p>
             </div>
           </div>
