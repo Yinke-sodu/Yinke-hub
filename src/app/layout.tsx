@@ -23,7 +23,6 @@ const notoSansSC = Noto_Sans_SC({
   subsets: ["latin"],
   display: "swap",
   weight: "variable",
-  axes: ["wght"],
 });
 
 export const metadata: Metadata = {
