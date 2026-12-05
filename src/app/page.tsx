@@ -170,9 +170,9 @@ export default function HomePage() {
                   className="block bg-white rounded-[12px] overflow-hidden hover:shadow-md transition-shadow"
                 >
                   <div className="aspect-[305/340] bg-[#E0E0E0] relative">
-                    {resource.thumbnail && (
+                    {resource.cover && (
                       <img
-                        src={resource.thumbnail}
+                        src={resource.cover}
                         alt={resource.name}
                         className="w-full h-full object-cover"
                       />
