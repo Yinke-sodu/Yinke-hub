@@ -34,7 +34,9 @@ export function Header() {
         {/* Logo — 大写粗体 */}
         <Link href="/" className="flex items-center group">
           <span
-            className="font-bold text-[24px] tracking-[1px] text-white"
+            className={`font-bold text-[24px] tracking-[1px] transition-colors ${
+              scrolled ? "text-[#000000]" : "text-white"
+            }`}
             style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
           >
             Yinke Design
@@ -47,7 +49,11 @@ export function Header() {
             <Link
               key={item.label}
               href={item.href}
-              className="text-[14px] !text-white hover:!text-white/80 transition-colors"
+              className={`text-[14px] transition-colors ${
+                scrolled
+                  ? "!text-[#666666] hover:!text-[#000000]"
+                  : "!text-white hover:!text-white/80"
+              }`}
             >
               {item.label}
             </Link>

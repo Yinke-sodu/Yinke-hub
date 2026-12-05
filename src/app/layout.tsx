@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, JetBrains_Mono, Noto_Sans_SC } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import "./globals.css";
@@ -14,6 +14,16 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jet-brains-mono",
   subsets: ["latin"],
   display: "swap",
+});
+
+// Variable font: supports wght (100-900) and opsz axes
+// Maps to --font-misans so existing code doesn't need changes
+const notoSansSC = Noto_Sans_SC({
+  variable: "--font-misans",
+  subsets: ["latin"],
+  display: "swap",
+  weight: "variable",
+  axes: ["wght"],
 });
 
 export const metadata: Metadata = {
@@ -33,7 +43,7 @@ export default function RootLayout({
   return (
     <html
       lang="zh-CN"
-      className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${notoSansSC.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-bg-primary text-text-primary">
         <Header />

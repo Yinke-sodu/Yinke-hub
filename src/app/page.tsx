@@ -8,10 +8,10 @@ import { getFeaturedResources } from "@/lib/resources";
 const HERO_PROXIMITY = {
   fromColor: "rgba(255,255,255,0.60)",
   toColor: "#ffffff",
-  fromFontVariationSettings: "'wght' 305, 'opsz' 44",
-  toFontVariationSettings: "'wght' 900, 'opsz' 60",
+  fromFontVariationSettings: "'wght' 400, 'opsz' 44",
+  toFontVariationSettings: "'wght' 800, 'opsz' 60",
   radius: 220,
-  scale: 1.10,
+  scale: 1.08,
   lift: 0.05,
   smoothing: 0.18,
 } as const;
@@ -50,7 +50,7 @@ export default function HomePage() {
 
         {/* 内容层 */}
         <div className="container-az relative z-10 text-left">
-          <div className="space-y-16">
+          <div className="space-y-16" style={{ letterSpacing: "1px" }}>
             {/* 第一行 */}
             <p
               className="text-[44px] sm:text-[52px] md:text-[60px] leading-[1.33] text-white"
