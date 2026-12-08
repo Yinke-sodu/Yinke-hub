@@ -29,7 +29,7 @@ export function Button({
 
   const variantClasses = {
     primary:
-      "bg-text-primary text-bg-primary hover:bg-text-secondary border border-text-primary",
+      "bg-text-primary !text-white hover:bg-text-secondary border border-text-primary",
     secondary:
       "bg-bg-primary text-text-primary hover:bg-bg-secondary border border-border-default hover:border-border-strong",
     ghost:

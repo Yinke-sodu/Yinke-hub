@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { Button } from "@/components/Button";
 import { ResourceCard } from "@/components/ResourceCard";
 import { RippleDistortion } from "@/components/RippleDistortion";
 import { VariableProximity } from "@/components/VariableProximity";
@@ -95,108 +93,156 @@ export default function HomePage() {
       </section>
 
       {/* ============================================
-          精选作品 — 白色背景 + 三列圆角卡片
+          精选作品 — #F8F8F8 背景 + 两列圆角卡片（Figma 还原）
       ============================================ */}
-      <section className="py-[72px]">
+      <section className="bg-[#F8F8F8] py-[100px]">
         <div className="container-az">
-          {/* 标题区 */}
-          <div className="space-y-3 mb-11">
-            <h2
-              className="text-[32px] md:text-[44px] font-bold leading-[1.32] tracking-[1px] text-[#000000]"
-              style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
-            >
-              精选作品
-            </h2>
-            <p
-              className="text-[18px] md:text-[24px] font-normal leading-[1.33] text-[#000000] opacity-60"
-              style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
-            >
-              专注于 AI 产品、桌面端体验与可扩展设计系统的 UI/UX 设计师。
-            </p>
-          </div>
+          {/* 标题区 — gap 44px */}
+          <div className="space-y-11 mb-11">
+            <div className="space-y-3">
+              <h2
+                className="text-[44px] font-bold leading-[1.33] text-[#000000]"
+                style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
+              >
+                精选作品
+              </h2>
+              <p
+                className="text-[24px] font-normal leading-[1.33] text-[#000000]"
+                style={{ fontFamily: "var(--font-misans), system-ui, sans-serif", fontWeight: 380 }}
+              >
+                专注于 AI 产品、桌面端体验与可扩展设计系统的 UI/UX 设计师。
+              </p>
+            </div>
 
-          {/* 三列卡片网格 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {featured.slice(0, 3).map((resource, i) => (
-              <ResourceCard key={resource.id} resource={resource} index={i} />
-            ))}
+            {/* 两列卡片网格 — gap 20px */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {featured.slice(0, 2).map((resource, i) => (
+                <ResourceCard
+                  key={resource.id}
+                  resource={resource}
+                  index={i}
+                  // 第一张卡（PPT Generator Skill）点击直接下载 zip
+                  downloadUrl={i === 0 ? "/ppt-generator-skill.zip" : undefined}
+                  downloadLabel={i === 0 ? "立即试用" : undefined}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
       {/* ============================================
-          About — 浅灰背景 + 左标题右描述
+          About — 白底 + 水平标题/描述 + 1大2小编卡组（Figma 还原）
+          Frame 45: pad 100/80, Frame 43 HORIZONTAL gap=257, Frame 38 HORIZONTAL gap=20
       ============================================ */}
-      <section className="bg-[#F8F8F8] py-[72px]">
-        <div className="container-az">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16">
-            {/* 左侧大标题 */}
-            <div className="md:col-span-5">
-              <h2
-                className="text-[32px] md:text-[44px] font-bold leading-[1.33] tracking-[1px] text-[#000000]"
-                style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
-              >
-                独立创作者
-                <br />
-                为 AI 时代打造工具
-              </h2>
-            </div>
-
-            {/* 右侧描述 + 按钮 */}
-            <div className="md:col-span-7 space-y-6">
-              <p
-                className="text-[18px] md:text-[24px] font-normal leading-[1.33] text-[#000000] opacity-60"
-                style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
-              >
-                我是一位设计师兼开发者，探索创意思维与人工智能交汇时会发生什么。这里的每一份资源，
-                都是一次小型实验、一件实用工具，或是迈向新事物的一步。
-              </p>
-              <Button
-                href="/about"
-                className="!bg-transparent !text-[#181819] !rounded-[44px] !h-12 !px-[26px] text-[16px] !font-medium !border !border-[#181819] hover:!bg-[#181819] hover:!text-white transition-colors"
-              >
-                了解更多
-              </Button>
-            </div>
+      <section className="bg-white py-[100px]">
+        <div className="container-az flex flex-col gap-11">
+          {/* 标题 + 描述 — 水平排布 */}
+          <div className="flex flex-col md:flex-row md:gap-[257px]">
+            <h2
+              className="text-[44px] font-bold leading-[1.33] text-[#000000] shrink-0"
+              style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
+            >
+              独立创作者
+              <br />
+              为 AI 时代打造工具
+            </h2>
+            <p
+              className="mt-8 md:mt-0 text-[24px] leading-[1.33] text-[#000000]"
+              style={{ fontFamily: "var(--font-pingfang), -apple-system, PingFang SC, system-ui, sans-serif", fontWeight: 380 }}
+            >
+              我是一位设计师兼开发者，探索创意思维与人工智能交汇时会发生什么。这里的每一份资源，
+              都是一次小型实验、一件实用工具，或是迈向新事物的一步。
+            </p>
           </div>
 
-          {/* 下方卡片占位 */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
-            {featured.slice(3, 7).length > 0 ? (
-              featured.slice(3, 7).map((resource, i) => (
-                <Link
-                  key={resource.id}
-                  href={`/explore/${resource.slug}`}
-                  className="block bg-white rounded-[12px] overflow-hidden hover:shadow-md transition-shadow"
-                >
-                  <div className="aspect-[305/340] bg-[#E0E0E0] relative">
-                    {resource.cover && (
-                      <img
-                        src={resource.cover}
-                        alt={resource.name}
-                        className="w-full h-full object-cover"
-                      />
-                    )}
-                  </div>
-                  <div className="p-4">
-                    <div className="text-[18px] font-semibold text-[#000000]">
-                      {resource.name}
-                    </div>
-                    <div className="text-[15px] text-[#000000] opacity-60 mt-1">
-                      {resource.summary}
-                    </div>
-                  </div>
-                </Link>
-              ))
-            ) : (
-              // 占位卡片
-              Array.from({ length: 4 }).map((_, i) => (
-                <div
-                  key={i}
-                  className="bg-white rounded-[12px] aspect-[305/477]"
+          {/* 卡片组 — 1大 + 2小, gap 20px
+              三张卡图片区统一固定高度（Figma 里都是 325px）→ 文字起始位置自然对齐
+          */}
+          <div className="flex flex-col md:flex-row gap-5">
+            {/* 大卡 */}
+            <div className="bg-[#F8F8F8] rounded-[16px] p-6 md:flex-[0_0_calc(50%+60px)] flex flex-col gap-6">
+              {/* 编号区 — 固定高度 md:h-[325px]，和 Figma 一致 */}
+              <div className="rounded-[4px] h-[200px] md:h-[325px] w-full overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/about-card-01.jpg"
+                  alt="01"
+                  className="w-full h-full object-cover"
                 />
-              ))
-            )}
+              </div>
+              {/* 文字区 */}
+              <div className="flex flex-col gap-1">
+                <h3
+                  className="text-[24px] font-normal leading-[1.33] text-[#000000]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  把做设计的判断拆成能调用的 skill
+                </h3>
+                <p
+                  className="text-[16px] font-normal leading-[1.38] text-[#A4A3AA]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  一套关于排版、配色与信息层级的可执行规则。不是模板合集，而是把设计师脑子里的判断标准写清楚，让你做下一版时能直接调用，也能按自己的情况改掉。
+                </p>
+              </div>
+            </div>
+
+            {/* 小卡 1 */}
+            <div className="bg-[#F8F8F8] rounded-[16px] p-6 flex-1 flex flex-col gap-6">
+              {/* 编号区 — 固定高度，和大卡完全相同 */}
+              <div className="rounded-[4px] h-[200px] md:h-[325px] w-full overflow-hidden">
+                <span
+                  className="text-[#CFCFD5] text-[88px] font-normal leading-none pt-1.5 pl-1.5 inline-block"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  02
+                </span>
+              </div>
+              {/* 文字区 */}
+              <div className="flex flex-col gap-1">
+                <h3
+                  className="text-[24px] font-normal leading-[1.33] text-[#000000]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  素材共享
+                </h3>
+                <p
+                  className="text-[16px] font-normal leading-[1.38] text-[#A4A3AA]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  源文件随取随用
+                </p>
+              </div>
+            </div>
+
+            {/* 小卡 2 */}
+            <div className="bg-[#F8F8F8] rounded-[16px] p-6 flex-1 flex flex-col gap-6">
+              {/* 编号区 — 固定高度，和大卡完全相同 */}
+              <div className="rounded-[4px] h-[200px] md:h-[325px] w-full overflow-hidden">
+                <span
+                  className="text-[#CFCFD5] text-[88px] font-normal leading-none pt-1.5 pl-1.5 inline-block"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  03
+                </span>
+              </div>
+              {/* 文字区 */}
+              <div className="flex flex-col gap-1">
+                <h3
+                  className="text-[24px] font-normal leading-[1.33] text-[#000000]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  设计笔记
+                </h3>
+                <p
+                  className="text-[16px] font-normal leading-[1.38] text-[#A4A3AA]"
+                  style={{ fontFamily: "-apple-system, PingFang SC, system-ui, sans-serif" }}
+                >
+                  踩过的坑全部公开
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

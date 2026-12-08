@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { label: "首页", href: "/" },
@@ -12,6 +13,8 @@ const NAV_ITEMS = [
 ];
 
 export function Header() {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -22,10 +25,13 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // 非首页（首页以外）始终白底黑字；首页透明→滚动后白底
+  const solid = !isHome || scrolled;
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+        solid
           ? "bg-white border-b border-[#E8E8EE]"
           : "bg-transparent"
       }`}
@@ -35,11 +41,11 @@ export function Header() {
         <Link href="/" className="flex items-center group">
           <span
             className={`font-bold text-[24px] tracking-[1px] transition-colors ${
-              scrolled ? "text-[#000000]" : "text-white"
+              solid ? "text-[#000000]" : "text-white"
             }`}
             style={{ fontFamily: "var(--font-misans), system-ui, sans-serif" }}
           >
-            Yinke Design
+            YINKE DESIGN
           </span>
         </Link>
 
@@ -50,7 +56,7 @@ export function Header() {
               key={item.label}
               href={item.href}
               className={`text-[14px] transition-colors ${
-                scrolled
+                solid
                   ? "!text-[#666666] hover:!text-[#000000]"
                   : "!text-white hover:!text-white/80"
               }`}
@@ -64,7 +70,7 @@ export function Header() {
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className={`md:hidden w-10 h-10 flex items-center justify-center rounded-md transition-colors ${
-            scrolled ? "hover:bg-black/10" : "hover:bg-white/10"
+            solid ? "hover:bg-black/10" : "hover:bg-white/10"
           }`}
           aria-label="Toggle menu"
         >
@@ -73,7 +79,7 @@ export function Header() {
             height="20"
             viewBox="0 0 20 20"
             fill="none"
-            stroke={scrolled ? "currentColor" : "#ffffff"}
+            stroke={solid ? "currentColor" : "#ffffff"}
           >
             {mobileOpen ? (
               <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
